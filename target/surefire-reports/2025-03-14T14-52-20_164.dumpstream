@@ -1,0 +1,5 @@
+# Created at 2025-03-14T14:52:20.383
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Jaringan\pemrograman-jaringan\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
